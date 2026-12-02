@@ -1,0 +1,11 @@
+{
+  "title": "ocivo",
+  "description": "An AI-powered business workspace that builds tailored dashboards, tools, and workflows to help teams organize operations and grow efficiently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
